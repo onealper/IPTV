@@ -142,6 +142,8 @@ http://88.212.7.14/live/bbc_first/index.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 #EXTINF:-1 tvg-name="Benguturk TV (1080p)" tvg-logo="https://i.imgur.com/p3ON1oX.png" tvg-id="BenguturkTV.tr@SD" tvg-country="TR" group-title="Turkey",Benguturk TV (1080p)
 http://185.234.111.229:8000/play/a05u
+#EXTINF:-1 tvg-name="Bi Kanal (1080p)" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" tvg-id="BiKanal.tr@SD" tvg-country="TR" group-title="Turkey",Bi Kanal (1080p)
+https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-name="Bir TV (720p)" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png" tvg-id="BirTV.tr@SD" tvg-country="TR" group-title="Turkey",Bir TV (720p)
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Bric ve Satranc TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/TXDV1ty.png" tvg-id="BricveSatrancTV.tr@SD" tvg-country="TR" group-title="Turkey",Bric ve Satranc TV (480p) [Not 24/7]
@@ -288,6 +290,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-name="On4 TV (1080p)" tvg-logo="https://i.imgur.com/qGRa1KI.png" tvg-id="On4TV.tr@SD" tvg-country="TR" group-title="Turkey",On4 TV (1080p)
 https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="Pati TV (1080p)" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" tvg-id="PatiTV.tr@SD" tvg-country="TR" group-title="Turkey",Pati TV (1080p)
+https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-name="Persiana Turkiye" tvg-logo="" tvg-id="PersianaTurkiye.fr@SD" tvg-country="TR" group-title="Turkey",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Power Dance (1080p)" tvg-logo="https://i.imgur.com/QpPteBO.png" tvg-id="PowerDance.tr@SD" tvg-country="TR" group-title="Turkey",Power Dance (1080p)
