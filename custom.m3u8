@@ -114,6 +114,8 @@ https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 https://mn-nl.mncdn.com/blutv_ulketv2/live.m3u8
 #EXTINF:-1 tvg-name="4U TV (720p)" tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-id="4UTV.tr@SD" tvg-country="TR" group-title="Turkey",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="A Para (1080p)" tvg-logo="https://i.imgur.com/GjHnq0c.png" tvg-id="APara.tr@SD" tvg-country="TR" group-title="Turkey",A Para (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-name="Aksu TV (720p)" tvg-logo="https://i.imgur.com/mgDCKiy.png" tvg-id="AksuTV.tr@SD" tvg-country="TR" group-title="Turkey",Aksu TV (720p)
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-Zahra TV Turkic (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr@SD" tvg-country="TR" group-title="Turkey",Al-Zahra TV Turkic (720p) [Not 24/7]
@@ -154,13 +156,13 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.tr@SD" tvg-country="TR" group-title="Turkey",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-name="Cay TV (720p)" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-id="CayTV.tr@SD" tvg-country="TR" group-title="Turkey",Cay TV (720p)
+#EXTINF:-1 tvg-name="Cay TV (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-id="CayTV.tr@SD" tvg-country="TR" group-title="Turkey",Cay TV (1080i) [Geo-blocked]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Cekmekoy TV (1080p)" tvg-logo="https://i.imgur.com/sjAGFWu.png" tvg-id="CekmekoyTV.tr@SD" tvg-country="TR" group-title="Turkey",Cekmekoy TV (1080p)
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
 #EXTINF:-1 tvg-name="Ciftci TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CLzP4vL.png" tvg-id="CiftciTV.tr@SD" tvg-country="TR" group-title="Turkey",Ciftci TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
-#EXTINF:-1 tvg-name="Cine 1 (1080p)" tvg-logo="" tvg-id="Cine1.tr@SD" tvg-country="TR" group-title="Turkey",Cine 1 (1080p)
+#EXTINF:-1 tvg-name="Cine 1 (1080p)" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" tvg-id="Cine1.tr@SD" tvg-country="TR" group-title="Turkey",Cine 1 (1080p)
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-name="CNN Turk (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" tvg-id="CNNTurk.tr@SD" tvg-country="TR" group-title="Turkey",CNN Turk (1080p)
 http://85.117.61.84/cnnturk/index.m3u8
