@@ -114,6 +114,8 @@ https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 https://mn-nl.mncdn.com/blutv_ulketv2/live.m3u8
 #EXTINF:-1 tvg-name="4U TV (720p)" tvg-logo="https://i.imgur.com/PexhKwp.png" tvg-id="4UTV.tr@SD" tvg-country="TR" group-title="Turkey",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="A News (1080p)" tvg-logo="https://i.imgur.com/6tWCzTp.png" tvg-id="ANews.tr@SD" tvg-country="TR" group-title="Turkey",A News (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1 tvg-name="A Para (1080p)" tvg-logo="https://i.imgur.com/GjHnq0c.png" tvg-id="APara.tr@SD" tvg-country="TR" group-title="Turkey",A Para (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-name="Aksu TV (720p)" tvg-logo="https://i.imgur.com/mgDCKiy.png" tvg-id="AksuTV.tr@SD" tvg-country="TR" group-title="Turkey",Aksu TV (720p)
@@ -133,7 +135,7 @@ https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png" tvg-id="ATVAlanya.tr@SD" tvg-country="TR" group-title="Turkey",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Avrupa (576p)" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" tvg-id="ATVAvrupa.tr@SD" tvg-country="TR" group-title="Turkey",ATV Avrupa (576p)
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 #EXTINF:-1 tvg-name="BBC Earth Turkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-id="BBCEarth.uk@Turkiye" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Turkey",BBC Earth Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
@@ -174,6 +176,8 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Diyar TV (720p)" tvg-logo="https://i.imgur.com/qWkHjRA.png" tvg-id="DiyarTV.tr@SD" tvg-country="TR" group-title="Turkey",Diyar TV (720p)
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+#EXTINF:-1 tvg-name="DMAX (Turkiye) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" tvg-id="DMAX.tr@SD" tvg-country="TR" group-title="Turkey",DMAX (Turkiye) (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-name="Dost TV (576p)" tvg-logo="https://dosttv.com/wp-content/uploads/2022/02/dost_logo.png" tvg-id="DostTV.tr@SD" tvg-country="TR" group-title="Turkey",Dost TV (576p)
 https://dost.stream.emsal.im/tv/live.m3u8
 #EXTINF:-1 tvg-name="Dream Turk (720p)" tvg-logo="https://i.imgur.com/vJ8VaZi.png" tvg-id="DreamTurk.tr@SD" tvg-country="TR" group-title="Turkey",Dream Turk (720p)
@@ -317,8 +321,6 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 #EXTINF:-1 tvg-name="RTG int." tvg-logo="https://i.imgur.com/ZpUNou4.png" tvg-id="RTGint.ru@SD" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Turkey",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
-#EXTINF:-1 tvg-name="S Sport 2" tvg-logo="https://i.imgur.com/2jIItAy.png" tvg-id="SSport2.tr@SD" tvg-country="TR" group-title="Turkey",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-name="Sat 7 Turk (1080p)" tvg-logo="https://i.imgur.com/cKQIK4i.png" tvg-id="Sat7Turk.cy@SD" tvg-country="TR" group-title="Turkey",Sat 7 Turk (1080p)
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 #EXTINF:-1 tvg-name="Semerkand TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/UVGGrQd.png" tvg-id="SemerkandTV.tr@SD" tvg-country="TR" group-title="Turkey",Semerkand TV (1080p) [Not 24/7]
@@ -346,6 +348,8 @@ https://canli.tgrthaber.com/tgrt.m3u8
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 #EXTINF:-1 tvg-name="Tivi 6 (720p)" tvg-logo="https://i.imgur.com/Mbi0jbz.png" tvg-id="Tivi6.tr@SD" tvg-country="TR" group-title="Turkey",Tivi 6 (720p)
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 tvg-name="Tivibu Spor (1080p)" tvg-logo="https://i.imgur.com/qvrKQY3.png" tvg-id="TivibuSpor.tr@SD" tvg-country="TR" group-title="Turkey",Tivibu Spor (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 #EXTINF:-1 tvg-name="TJK TV 2 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-id="TJKTV2.tr@SD" tvg-country="TR" group-title="Turkey",TJK TV 2 (1080p) [Not 24/7]
 https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 #EXTINF:-1 tvg-name="TJK TV (1080p)" tvg-logo="https://i.imgur.com/3zHdkYG.png" tvg-id="TJKTV.tr@SD" tvg-country="TR" group-title="Turkey",TJK TV (1080p)
@@ -473,6 +477,8 @@ https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8
 https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 #EXTINF:-1 tvg-name="House of Lies" tvg-logo="https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png" tvg-id="HouseofLies.se@SE" tvg-country="SE" group-title="Sweden",House of Lies
 https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery (Sweden)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-id="InvestigationDiscovery.se@SD" tvg-country="SE" group-title="Sweden",Investigation Discovery (Sweden)
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
 #EXTINF:-1 tvg-name="Jersey Shore Family Vacation" tvg-logo="https://images.pluto.tv/channels/6728c831c7626f0008b28127/colorLogoPNG.png" tvg-id="JerseyShoreFamilyVacation.se@SE" tvg-country="SE" group-title="Sweden",Jersey Shore Family Vacation
 https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
 #EXTINF:-1 tvg-name="Judge Judy (Sweden)" tvg-logo="https://images.pluto.tv/channels/6380c36389eccc000858c50f/colorLogoPNG.png" tvg-id="JudgeJudy.se@SE" tvg-country="SE" group-title="Sweden",Judge Judy (Sweden)
@@ -603,6 +609,10 @@ https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
 https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
 #EXTINF:-1 tvg-name="Unga Mammor" tvg-logo="https://images.pluto.tv/channels/61c1e1c445b45d0007aad03e/colorLogoPNG.png" tvg-id="UngaMammor.se@SE" tvg-country="SE" group-title="Sweden",Unga Mammor
 https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
+#EXTINF:-1 tvg-name="V Series" tvg-logo="https://i.imgur.com/IXWuXB0.png" tvg-id="VSeries.se@SD" tvg-country="SE" group-title="Sweden",V Series
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
+#EXTINF:-1 tvg-name="V Sport Golf" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-id="VSportGolf.se@SD" tvg-country="SE" group-title="Sweden",V Sport Golf
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295
 #EXTINF:-1 tvg-name="Viafree Movies" tvg-logo="https://images.pluto.tv/channels/62bebc3459624e00078209c3/colorLogoPNG.png" tvg-id="ViafreeMovies.se@SE" tvg-country="SE" group-title="Sweden",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
 #EXTINF:-1 tvg-name="Wildfire" tvg-logo="https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png" tvg-id="Wildfire.se@SE" tvg-country="SE" group-title="Sweden",Wildfire
