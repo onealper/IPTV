@@ -126,10 +126,8 @@ https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-Zahra TV Turkic (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/QEHKGnG.png" tvg-id="AlZahraTVTurkic.tr@SD" tvg-country="TR" group-title="Turkey",Al-Zahra TV Turkic (720p) [Not 24/7]
 https://live.al-zahratv.com/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Alanya Posta TV (1080p)" tvg-logo="https://i.imgur.com/a3w9eFe.png" tvg-id="AlanyaPostaTV.tr@SD" tvg-country="TR" group-title="Turkey",Alanya Posta TV (1080p)
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-#EXTINF:-1 tvg-name="Altas TV (1080p)" tvg-logo="https://i.imgur.com/XaJ7fp6.png" tvg-id="AltasTV.tr@SD" tvg-country="TR" group-title="Turkey",Altas TV (1080p)
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="Altas TV (720p)" tvg-logo="https://i.imgur.com/XaJ7fp6.png" tvg-id="AltasTV.tr@SD" tvg-country="TR" group-title="Turkey",Altas TV (720p)
+https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Anadolu Net TV (1080p)" tvg-logo="https://www.anadolunettv.com/d/r/logo.png" tvg-id="AnadoluNetTV.tr@SD" tvg-country="TR" group-title="Turkey",Anadolu Net TV (1080p)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-name="Aras TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/JsDCyWG.png" tvg-id="ArasTV.tr@SD" tvg-country="TR" group-title="Turkey",Aras TV (576p) [Not 24/7]
@@ -138,16 +136,14 @@ http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png" tvg-id="ATVAlanya.tr@SD" tvg-country="TR" group-title="Turkey",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:-1 tvg-name="ATV Avrupa (576p)" tvg-logo="https://i.tmgrup.com.tr/aav/site/v1/i/atv-avrupa-logo.png" tvg-id="ATVAvrupa.tr@SD" tvg-country="TR" group-title="Turkey",ATV Avrupa (576p)
-https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 #EXTINF:-1 tvg-name="BBC Earth Turkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-id="BBCEarth.uk@Turkiye" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Turkey",BBC Earth Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
 #EXTINF:-1 tvg-name="BBC First Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" tvg-id="BBCFirst.uk@Turkiye" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Turkey",BBC First Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbc_first/index.m3u8
-#EXTINF:-1 tvg-name="Benguturk TV (1080p)" tvg-logo="https://i.imgur.com/p3ON1oX.png" tvg-id="BenguturkTV.tr@SD" tvg-country="TR" group-title="Turkey",Benguturk TV (1080p)
-http://185.234.111.229:8000/play/a05u
+#EXTINF:-1 tvg-name="Benguturk TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/p3ON1oX.png" tvg-id="BenguturkTV.tr@SD" tvg-country="TR" group-title="Turkey",Benguturk TV (720p) [Not 24/7]
+https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-name="Bi Kanal (1080p)" tvg-logo="https://www.bikanal.com/frontend/img/logo.webp" tvg-id="BiKanal.tr@SD" tvg-country="TR" group-title="Turkey",Bi Kanal (1080p)
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-name="Bir TV (720p)" tvg-logo="https://birtv.tv/assets/upload/637f83951df60.png" tvg-id="BirTV.tr@SD" tvg-country="TR" group-title="Turkey",Bir TV (720p)
@@ -156,14 +152,10 @@ https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 tvg-name="BRTV (Turkiye) (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/U3qlEAp.png" tvg-id="BRTV.tr@SD" tvg-country="TR" group-title="Turkey",BRTV (Turkiye) (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Bursa TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/9cl1MR8.png" tvg-id="BursaTV.tr@SD" tvg-country="TR" group-title="Turkey",Bursa TV (720p) [Not 24/7]
-https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.tr@SD" tvg-country="TR" group-title="Turkey",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1 tvg-name="Cay TV (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-id="CayTV.tr@SD" tvg-country="TR" group-title="Turkey",Cay TV (1080i) [Geo-blocked]
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-name="Cekmekoy TV (1080p)" tvg-logo="https://i.imgur.com/sjAGFWu.png" tvg-id="CekmekoyTV.tr@SD" tvg-country="TR" group-title="Turkey",Cekmekoy TV (1080p)
-https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
+#EXTINF:-1 tvg-name="Cay TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-id="CayTV.tr@SD" tvg-country="TR" group-title="Turkey",Cay TV (720p) [Geo-blocked]
+https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Ciftci TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CLzP4vL.png" tvg-id="CiftciTV.tr@SD" tvg-country="TR" group-title="Turkey",Ciftci TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine 1 (1080p)" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png" tvg-id="Cine1.tr@SD" tvg-country="TR" group-title="Turkey",Cine 1 (1080p)
@@ -190,14 +182,12 @@ https://canli.edessatv.com/hls/stream.m3u8
 https://cdn.ekoturk.net/hls/master.m3u8
 #EXTINF:-1 tvg-name="ERTV (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/VDGEPrD.png" tvg-id="ERTV.tr@SD" tvg-country="TR" group-title="Turkey",ERTV (1080p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 tvg-name="Erzurum Web TV (720p)" tvg-logo="https://i.imgur.com/HF7N4Li.png" tvg-id="ErzurumWebTV.tr@SD" tvg-country="TR" group-title="Turkey",Erzurum Web TV (720p)
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
 #EXTINF:-1 tvg-name="ES TV (720p)" tvg-logo="https://i.imgur.com/epAEBrp.png" tvg-id="ESTV.tr@SD" tvg-country="TR" group-title="Turkey",ES TV (720p)
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Kayseri (720p)" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_msPtG6zfPKIJIIdvG4dehXLoVoXcHM2-2HL9YxsNYzGQ=s512-c-k-c0x00ffffff-no-rj" tvg-id="ETVKayseri.tr@SD" tvg-country="TR" group-title="Turkey",ETV Kayseri (720p)
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Manisa (1080p) [Not 24/7]" tvg-logo="https://i.ibb.co/QKXtdkz/sOd3INg.png" tvg-id="ETVManisa.tr@SD" tvg-country="TR" group-title="Turkey",ETV Manisa (1080p) [Not 24/7]
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Euro D (720p)" tvg-logo="https://i.imgur.com/x9kHsXo.png" tvg-id="EuroD.tr@SD" tvg-country="TR" group-title="Turkey",Euro D (720p)
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 #EXTINF:-1 tvg-name="Eurosport 1 Turkiye (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-id="Eurosport1.fr@Turkiye" tvg-country="TR" group-title="Turkey",Eurosport 1 Turkiye (1080p)
@@ -212,22 +202,20 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-name="Flash Haber TV (1080p)" tvg-logo="" tvg-id="FlashHaberTV.tr@SD" tvg-country="TR" group-title="Turkey",Flash Haber TV (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Fortuna TV (720p)" tvg-logo="https://i.imgur.com/ZbUSlOC.png" tvg-id="FortunaTV.tr@SD" tvg-country="TR" group-title="Turkey",Fortuna TV (720p)
-https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="Fortuna TV (1080p)" tvg-logo="https://i.imgur.com/ZbUSlOC.png" tvg-id="FortunaTV.tr@SD" tvg-country="TR" group-title="Turkey",Fortuna TV (1080p)
+https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Guneydogu TV (720p)" tvg-logo="https://i.imgur.com/JT5pp3Y.png" tvg-id="GuneydoguTV.tr@SD" tvg-country="TR" group-title="Turkey",Guneydogu TV (720p)
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Haber61 TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/2a2XUKl.png" tvg-id="Haber61TV.tr@SD" tvg-country="TR" group-title="Turkey",Haber61 TV (720p) [Not 24/7]
 https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-name="Haber Global (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/fu6XeGS.png" tvg-id="HaberGlobal.tr@SD" tvg-country="TR" group-title="Turkey",Haber Global (720p) [Not 24/7]
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
-#EXTINF:-1 tvg-name="Hunat TV (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/NrxHGnb.png" tvg-id="HunatTV.tr@SD" tvg-country="TR" group-title="Turkey",Hunat TV (480p) [Not 24/7]
-https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8
-#EXTINF:-1 tvg-name="Icel TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/CGwImKv.png" tvg-id="IcelTV.tr@SD" tvg-country="TR" group-title="Turkey",Icel TV (720p) [Not 24/7]
-https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="Hunat TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/NrxHGnb.png" tvg-id="HunatTV.tr@SD" tvg-country="TR" group-title="Turkey",Hunat TV (720p) [Geo-blocked]
+https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
+#EXTINF:-1 tvg-name="Icel TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/CGwImKv.png" tvg-id="IcelTV.tr@SD" tvg-country="TR" group-title="Turkey",Icel TV (1080p) [Not 24/7]
+https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Ilke TV (1080p)" tvg-logo="https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png" tvg-id="IlkeTV.tr@HD" tvg-country="TR" group-title="Turkey",Ilke TV (1080p)
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-name="Kanal 3 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/eXErSv0.png" tvg-id="Kanal3.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 3 (1080p) [Not 24/7]
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 7 Avrupa (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/wlfyj5l.png" tvg-id="Kanal7Avrupa.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 7 Avrupa (720p) [Not 24/7]
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 12 (720p)" tvg-logo="https://i.imgur.com/51xCkXG.png" tvg-id="Kanal12.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 12 (720p)
@@ -239,17 +227,11 @@ https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8
 #EXTINF:-1 tvg-name="Kanal 26 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Mr7XPii.png" tvg-id="Kanal26.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 26 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 32 (720p) [Not 24/7]" tvg-logo="" tvg-id="Kanal32.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 32 (720p) [Not 24/7]
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-#EXTINF:-1 tvg-name="Kanal 33 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/5WYaoFZ.png" tvg-id="Kanal33.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 33 (720p) [Not 24/7]
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-#EXTINF:-1 tvg-name="Kanal 34 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SIaI6Sj.png" tvg-id="Kanal34.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 34 (720p) [Not 24/7]
-https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
+https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 58 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/Rgc66sv.png" tvg-id="Kanal58.tr@SD" tvg-country="TR" group-title="Turkey",Kanal 58 (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal Firat (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/3o8Rokp.png" tvg-id="KanalFirat.tr@SD" tvg-country="TR" group-title="Turkey",Kanal Firat (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:-1 tvg-name="Kanal Hayat (1080p)" tvg-logo="https://i.imgur.com/eikZj19.png" tvg-id="KanalHayat.tr@SD" tvg-country="TR" group-title="Turkey",Kanal Hayat (1080p)
-https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 #EXTINF:-1 tvg-name="Kanal V (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/7RNjTno.png" tvg-id="KanalV.tr@SD" tvg-country="TR" group-title="Turkey",Kanal V (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 #EXTINF:-1 tvg-name="Kay TV (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/MymuDJ1.png" tvg-id="KayTV.tr@SD" tvg-country="TR" group-title="Turkey",Kay TV (576p) [Geo-blocked]
@@ -271,7 +253,7 @@ https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 tvg-name="Life TV (Turkiye) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/lWeJxm0.png" tvg-id="LifeTV.tr@SD" tvg-country="TR" group-title="Turkey",Life TV (Turkiye) (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 #EXTINF:-1 tvg-name="Line TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6GNp7f8.png" tvg-id="LineTV.tr@SD" tvg-country="TR" group-title="Turkey",Line TV (720p) [Not 24/7]
-https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Luys TV (1080p)" tvg-logo="https://i.imgur.com/9EruWIQ.png" tvg-id="LuysTV.tr@SD" tvg-country="TR" group-title="Turkey",Luys TV (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MaviKaradeniz TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/wyWappU.png" tvg-id="MaviKaradenizTV.tr@SD" tvg-country="TR" group-title="Turkey",MaviKaradeniz TV (1080p) [Not 24/7]
@@ -284,12 +266,8 @@ https://vhxyrsly.rocketcdn.com/meltemtv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8
 #EXTINF:-1 tvg-name="Moj TV (1080p)" tvg-logo="https://tvmoj.com/wp-content/uploads/2026/02/logojadidmoj-1-300x143.png" tvg-id="MojTV.tr@SD" tvg-country="TR" group-title="Turkey",Moj TV (1080p)
 https://mojhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="MovieSmart Turk (576p)" tvg-logo="https://i.imgur.com/DWN9ulT.png" tvg-id="MovieSmartTurk.tr@SD" tvg-country="TR" group-title="Turkey",MovieSmart Turk (576p)
-http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
-#EXTINF:-1 tvg-name="MTurk TV (1080p)" tvg-logo="https://i.imgur.com/xj1gvrq.png" tvg-id="MTurkTV.tr@SD" tvg-country="TR" group-title="Turkey",MTurk TV (1080p)
-https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-name="Natural TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/rfcJ674.png" tvg-id="NaturalTV.tr@SD" tvg-country="TR" group-title="Turkey",Natural TV (720p) [Not 24/7]
-http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-name="MTurk TV (720p)" tvg-logo="https://i.imgur.com/xj1gvrq.png" tvg-id="MTurkTV.tr@SD" tvg-country="TR" group-title="Turkey",MTurk TV (720p)
+https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" tvg-id="NOW.tr@SD" tvg-country="TR" group-title="Turkey",NOW (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-name="Number 1 Ask (720p)" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-id="Number1Ask.tr@SD" tvg-country="TR" group-title="Turkey",Number 1 Ask (720p)
@@ -305,7 +283,7 @@ https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 tvg-name="OlayTurk TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/e9ca6gc.png" tvg-id="OlayTurkTV.tr@SD" tvg-country="TR" group-title="Turkey",OlayTurk TV (720p) [Geo-blocked]
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 #EXTINF:-1 tvg-name="On4 TV (1080p)" tvg-logo="https://i.imgur.com/qGRa1KI.png" tvg-id="On4TV.tr@SD" tvg-country="TR" group-title="Turkey",On4 TV (1080p)
-https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
+https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Pati TV (1080p)" tvg-logo="https://patitv.com.tr/wp-content/themes/pati-tv/assets/img/logo-240.png" tvg-id="PatiTV.tr@SD" tvg-country="TR" group-title="Turkey",Pati TV (1080p)
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 #EXTINF:-1 tvg-name="Persiana Turkiye" tvg-logo="" tvg-id="PersianaTurkiye.fr@SD" tvg-country="TR" group-title="Turkey",Persiana Turkiye
@@ -349,8 +327,6 @@ https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Tempo TV (720p)" tvg-logo="https://i.imgur.com/tZpx32y.png" tvg-id="TempoTV.tr@SD" tvg-country="TR" group-title="Turkey",Tempo TV (720p)
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:-1 tvg-name="TGRT Belgesel (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/VwWTnf0.png" tvg-id="TGRTBelgesel.tr@SD" tvg-country="TR" group-title="Turkey",TGRT Belgesel (576p) [Not 24/7]
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TGRT Haber (720p)" tvg-logo="https://i.imgur.com/PrxwKDw.png" tvg-id="TGRTHaber.tr@SD" tvg-country="TR" group-title="Turkey",TGRT Haber (720p)
 https://canli.tgrthaber.com/tgrt.m3u8
 #EXTINF:-1 tvg-name="Thaqalayn TV (480p)" tvg-logo="https://i.imgur.com/u02FSgI.png" tvg-id="ThaqalaynTV.tr@SD" tvg-country="TR" group-title="Turkey",Thaqalayn TV (480p)
@@ -367,24 +343,20 @@ https://tjktv-live.tjk.org/tjktv.m3u8
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 #EXTINF:-1 tvg-name="Trabzon Buyuksehir Belediyesi TV" tvg-logo="https://tbbweb.tv/img/logo.png" tvg-id="TrabzonBuyuksehirBelediyesiTV.tr@FHD" tvg-country="TR" group-title="Turkey",Trabzon Buyuksehir Belediyesi TV
 https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
-#EXTINF:-1 tvg-name="TRT 3 (1080p)" tvg-logo="https://i.imgur.com/JrWFwBd.png" tvg-id="TRT3.tr@SD" tvg-country="TR" group-title="Turkey",TRT 3 (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
 #EXTINF:-1 tvg-name="TRT Genc (1440p) [Geo-blocked]" tvg-logo="https://i.imgur.com/fCHQYWS.png" tvg-id="TRTGenc.tr@SD" tvg-country="TR" group-title="Turkey",TRT Genc (1440p) [Geo-blocked]
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TRT Spor Yildiz (1440p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg/960px-TRT_Spor_Y%C4%B1ld%C4%B1z_Logo.svg.png" tvg-id="TRTSporYildiz.tr@SD" tvg-country="TR" group-title="Turkey",TRT Spor Yildiz (1440p) [Geo-blocked]
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
-#EXTINF:-1 tvg-name="TurkHaber TV (720p)" tvg-logo="https://i.imgur.com/2AcRKdL.png" tvg-id="TurkHaberTV.tr@SD" tvg-country="TR" group-title="Turkey",TurkHaber TV (720p)
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-#EXTINF:-1 tvg-name="Turksat Tanitim (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/T%C3%BCrksat_logo.svg/960px-T%C3%BCrksat_logo.svg.png" tvg-id="TurksatTanitim.tr@SD" tvg-country="TR" group-title="Turkey",Turksat Tanitim (1080p) [Geo-blocked]
-http://176.65.153.26:6004/play/a02s/index.m3u8
+#EXTINF:-1 tvg-name="TurkHaber TV (1080p)" tvg-logo="https://i.imgur.com/2AcRKdL.png" tvg-id="TurkHaberTV.tr@SD" tvg-country="TR" group-title="Turkey",TurkHaber TV (1080p)
+https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="TV 1 (Turkiye) (720p)" tvg-logo="https://i.imgur.com/8CtrYVb.png" tvg-id="TV1.tr@SD" tvg-country="TR" group-title="Turkey",TV 1 (Turkiye) (720p)
-https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="TV 41 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6T472LM.png" tvg-id="TV41.tr@SD" tvg-country="TR" group-title="Turkey",TV 41 (720p) [Not 24/7]
-http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8
+https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
 #EXTINF:-1 tvg-name="TV 42 (1080p)" tvg-logo="https://www.tv42.com.tr/logo.png" tvg-id="TV42.tr@SD" tvg-country="TR" group-title="Turkey",TV 42 (1080p)
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
 #EXTINF:-1 tvg-name="TV 52 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/k4R5CzO.png" tvg-id="TV52.tr@SD" tvg-country="TR" group-title="Turkey",TV 52 (720p) [Not 24/7]
-https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="TV 264 (1080p)" tvg-logo="https://i.imgur.com/tudXdOZ.png" tvg-id="TV264.tr@SD" tvg-country="TR" group-title="Turkey",TV 264 (1080p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Den (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/Uhg95Ze.png" tvg-id="TVDen.tr@SD" tvg-country="TR" group-title="Turkey",TV Den (576p) [Not 24/7]
@@ -395,9 +367,6 @@ https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 #EXTINF:-1 tvg-name="Vav TV (1080p)" tvg-logo="https://i.imgur.com/jw0gB8L.png" tvg-id="VavTV.tr@SD" tvg-country="TR" group-title="Turkey",Vav TV (1080p)
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Viasat History (Turkiye) (720p)" tvg-logo="https://i.imgur.com/wRP9XA7.png" tvg-id="ViasatHistory.tr@SD" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Turkey",Viasat History (Turkiye) (720p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://nord.ayakkabiparti.lol/viasathistory/index.m3u8
 #EXTINF:-1 tvg-name="YOL TV (720p)" tvg-logo="https://i.imgur.com/rTBX6lS.png" tvg-id="YOLTV.de@SD" tvg-country="TR" group-title="Turkey",YOL TV (720p)
 https://live.yoltv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Zarok TV (720p)" tvg-logo="https://i.imgur.com/o0eevnb.png" tvg-id="ZarokTV.tr@SD" tvg-country="TR" group-title="Turkey",Zarok TV (720p)
