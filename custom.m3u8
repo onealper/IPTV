@@ -136,9 +136,6 @@ http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Alanya (1080p)" tvg-logo="https://i.imgur.com/bUwarR0.png" tvg-id="ATVAlanya.tr@SD" tvg-country="TR" group-title="Turkey",ATV Alanya (1080p)
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
-#EXTINF:-1 tvg-name="BBC Earth Turkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg" tvg-id="BBCEarth.uk@Turkiye" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Turkey",BBC Earth Turkiye
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://nord.ayakkabiparti.lol/bbc/index.m3u8
 #EXTINF:-1 tvg-name="BBC First Turkiye" tvg-logo="https://i.imgur.com/UBoBYUI.png" tvg-id="BBCFirst.uk@Turkiye" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Turkey",BBC First Turkiye
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbc_first/index.m3u8
@@ -495,12 +492,14 @@ https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8
 https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8
 #EXTINF:-1 tvg-name="MTV The Hills" tvg-logo="https://images.pluto.tv/channels/61c09039ebd75200072587f9/colorLogoPNG.png" tvg-id="MTVTheHills.se@SE" tvg-country="SE" group-title="Sweden",MTV The Hills
 https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8
+#EXTINF:-1 tvg-name="National Geographic (Sweden) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-id="NationalGeographic.se@SD" tvg-country="SE" group-title="Sweden",National Geographic (Sweden) (1080p)
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 #EXTINF:-1 tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-id="NonStopKungFu.se@SE" tvg-country="SE" group-title="Sweden",NonStop Kung Fu
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 #EXTINF:-1 tvg-name="NRK1 (720p)" tvg-logo="https://i.imgur.com/9tj8ds7.png" tvg-id="NRK1.no@SD" tvg-country="SE" group-title="Sweden",NRK1 (720p)
 http://185.19.191.171:8090/NRK1/index.m3u8
-#EXTINF:-1 tvg-name="NRK2 (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/SiAdoK9.png" tvg-id="NRK2.no@SD" tvg-country="SE" group-title="Sweden",NRK2 (1080i) [Geo-blocked]
-https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
+#EXTINF:-1 tvg-name="NRK2" tvg-logo="https://i.imgur.com/SiAdoK9.png" tvg-id="NRK2.no@SD" tvg-country="SE" group-title="Sweden",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 #EXTINF:-1 tvg-name="NRK3 (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/TNhV2I7.png" tvg-id="NRK3.no@SD" tvg-country="SE" group-title="Sweden",NRK3 (1080i) [Geo-blocked]
 https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
 #EXTINF:-1 tvg-name="NRK Super (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/xIATe2T.png" tvg-id="NRKSuper.no@SD" tvg-country="SE" group-title="Sweden",NRK Super (1080i) [Geo-blocked]
@@ -557,6 +556,10 @@ https://jmp2.uk/plu-68dfa1e7fae18f8db6218703.m3u8
 https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8
 #EXTINF:-1 tvg-name="Scorpion" tvg-logo="https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png" tvg-id="Scorpion.se@SE" tvg-country="SE" group-title="Sweden",Scorpion
 https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8
+#EXTINF:-1 tvg-name="SF-kanalen (1080p)" tvg-logo="https://i.imgur.com/YpnN63k.png" tvg-id="SFkanalen.se@SD" tvg-country="SE" group-title="Sweden",SF-kanalen (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
+#EXTINF:-1 tvg-name="Sjuan (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Sjuan_2018.svg/960px-Sjuan_2018.svg.png" tvg-id="Sjuan.se@SD" tvg-country="SE" group-title="Sweden",Sjuan (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
 #EXTINF:-1 tvg-name="Skonhetsfallan Danmark" tvg-logo="https://images.pluto.tv/channels/643808dce0789d00084797f6/colorLogoPNG.png" tvg-id="SkonhetsfallanDanmark.se@SE" tvg-country="SE" group-title="Sweden",Skonhetsfallan Danmark
 https://jmp2.uk/plu-643808dce0789d00084797f6.m3u8
 #EXTINF:-1 tvg-name="South Park Armageddon" tvg-logo="https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png" tvg-id="SouthParkArmageddon.se@SE" tvg-country="SE" group-title="Sweden",South Park Armageddon
@@ -595,8 +598,30 @@ https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8
 https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
 #EXTINF:-1 tvg-name="True crime fran Viaplay" tvg-logo="https://images.pluto.tv/channels/645cb7857cb4b1000859c57c/colorLogoPNG.png" tvg-id="TruecrimefranViaplay.se@SE" tvg-country="SE" group-title="Sweden",True crime fran Viaplay
 https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
+#EXTINF:-1 tvg-name="TV4 (Sweden) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/TV4sweden_logo.svg/960px-TV4sweden_logo.svg.png" tvg-id="TV4.se@SD" tvg-country="SE" group-title="Sweden",TV4 (Sweden) (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Fakta (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg" tvg-id="TV4Fakta.se@SD" tvg-country="SE" group-title="Sweden",TV4 Fakta (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Film (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg" tvg-id="TV4Film.se@SD" tvg-country="SE" group-title="Sweden",TV4 Film (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Guld (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/TV4_Guld_Logo_2023.svg" tvg-id="TV4Guld.se@SD" tvg-country="SE" group-title="Sweden",TV4 Guld (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Hockey (720p)" tvg-logo="https://i.imgur.com/GZ0rLfa.png" tvg-id="TV4Hockey.se@SD" tvg-country="SE" group-title="Sweden",TV4 Hockey (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Motor (720p)" tvg-logo="https://i.imgur.com/IWEOuwZ.png" tvg-id="TV4Motor.se@SD" tvg-country="SE" group-title="Sweden",TV4 Motor (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Sportkanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" tvg-id="TV4Sportkanalen.se@SD" tvg-country="SE" group-title="Sweden",TV4 Sportkanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
+#EXTINF:-1 tvg-name="TV4 Tennis (1080p)" tvg-logo="https://i.imgur.com/ZW4rCG1.png" tvg-id="TV4Tennis.se@SD" tvg-country="SE" group-title="Sweden",TV4 Tennis (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
 #EXTINF:-1 tvg-name="Unga Mammor" tvg-logo="https://images.pluto.tv/channels/61c1e1c445b45d0007aad03e/colorLogoPNG.png" tvg-id="UngaMammor.se@SE" tvg-country="SE" group-title="Sweden",Unga Mammor
 https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
+#EXTINF:-1 tvg-name="V Film Hits (1080p)" tvg-logo="https://i.imgur.com/ga6EOsb.png" tvg-id="VFilmHits.se@SD" tvg-country="SE" group-title="Sweden",V Film Hits (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+#EXTINF:-1 tvg-name="V Film Premiere (540p)" tvg-logo="https://i.imgur.com/QdFKe21.png" tvg-id="VFilmPremiere.se@SD" tvg-country="SE" group-title="Sweden",V Film Premiere (540p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+#EXTINF:-1 tvg-name="V Series (1080p)" tvg-logo="https://i.imgur.com/IXWuXB0.png" tvg-id="VSeries.se@SD" tvg-country="SE" group-title="Sweden",V Series (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 #EXTINF:-1 tvg-name="V Sport Golf (540p)" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-id="VSportGolf.se@SD" tvg-country="SE" group-title="Sweden",V Sport Golf (540p)
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-name="V Sport Motor (1080p)" tvg-logo="https://i.imgur.com/zspl8AY.png" tvg-id="VSportMotor.se@SD" tvg-country="SE" group-title="Sweden",V Sport Motor (1080p)
