@@ -276,7 +276,7 @@ https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="MTurk TV (720p)" tvg-logo="https://i.imgur.com/xj1gvrq.png" tvg-id="MTurkTV.tr@SD" tvg-country="TR" group-title="Turkey",MTurk TV (720p)
 https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" tvg-id="NOW.tr@SD" tvg-country="TR" group-title="Turkey",NOW (720p)
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-name="Number 1 Ask (720p)" tvg-logo="https://i.imgur.com/slwbux7.png" tvg-id="Number1Ask.tr@SD" tvg-country="TR" group-title="Turkey",Number 1 Ask (720p)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
 #EXTINF:-1 tvg-name="Number 1 Damar (720p)" tvg-logo="https://i.imgur.com/rYtbAGZ.png" tvg-id="Number1Damar.tr@SD" tvg-country="TR" group-title="Turkey",Number 1 Damar (720p)
@@ -634,7 +634,7 @@ http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
 #EXTINF:-1 tvg-name="TV4 Sport Live 4 (720p)" tvg-logo="https://i.imgur.com/KBHOg6D.png" tvg-id="TV4SportLive4.se@SD" tvg-country="SE" group-title="Sweden",TV4 Sport Live 4 (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
-#EXTINF:-1 tvg-name="TV4 Sportkanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" tvg-id="TV4Sportkanalen.se@SD" tvg-country="SE" group-title="Sweden",TV4 Sportkanalen
+#EXTINF:-1 tvg-name="TV4 Sportkanalen (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" tvg-id="TV4Sportkanalen.se@SD" tvg-country="SE" group-title="Sweden",TV4 Sportkanalen (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 #EXTINF:-1 tvg-name="TV4 Tennis (1080p)" tvg-logo="https://i.imgur.com/ZW4rCG1.png" tvg-id="TV4Tennis.se@SD" tvg-country="SE" group-title="Sweden",TV4 Tennis (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
