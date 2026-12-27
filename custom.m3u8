@@ -159,6 +159,8 @@ http://139.162.182.79/live/test/index.m3u8
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetwork.tr@SD" tvg-country="TR" group-title="Turkey",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito MENA Turkiye (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-id="CartoonitoMENA.uk@Turkiye" tvg-country="TR" group-title="Turkey",Cartoonito MENA Turkiye (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 tvg-name="Cay TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/ndupxwu.png" tvg-id="CayTV.tr@SD" tvg-country="TR" group-title="Turkey",Cay TV (720p) [Geo-blocked]
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="CBC (Azerbaijan) [Geo-blocked]" tvg-logo="https://i.imgur.com/wVT0dwO.png" tvg-id="CBC.az@SD" tvg-country="TR" group-title="Turkey",CBC (Azerbaijan) [Geo-blocked]
@@ -253,6 +255,8 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Konya Olay TV (720p)" tvg-logo="https://www.konyaolaytv.com/upload/tema/20230307__5154687762.jpg" tvg-id="KonyaOlayTV.tr@SD" tvg-country="TR" group-title="Turkey",Konya Olay TV (720p)
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
+#EXTINF:-1 tvg-name="Koza TV" tvg-logo="https://i.imgur.com/jeFTUGp.png" tvg-id="KozaTV.tr@SD" tvg-country="TR" group-title="Turkey",Koza TV
+https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 #EXTINF:-1 tvg-name="KRT (1080p)" tvg-logo="https://i.imgur.com/9ZKqdQJ.png" tvg-id="KRT.tr@SD" tvg-country="TR" group-title="Turkey",KRT (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 #EXTINF:-1 tvg-name="Lalegul TV (1080p)" tvg-logo="https://i.imgur.com/wwCysFs.png" tvg-id="LalegulTV.tr@SD" tvg-country="TR" group-title="Turkey",Lalegul TV (1080p)
@@ -309,6 +313,8 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTurk TV (720p)" tvg-logo="https://i.imgur.com/9OPoXQG.png" tvg-id="PowerTurkTV.tr@SD" tvg-country="TR" group-title="Turkey",PowerTurk TV (720p)
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Radyo Gunes (360p)" tvg-logo="https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png" tvg-id="RadyoGunes.tr@SD" tvg-country="TR" group-title="Turkey",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-name="RTG int." tvg-logo="https://i.imgur.com/ZpUNou4.png" tvg-id="RTGint.ru@SD" tvg-country="TR" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Turkey",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0bw
@@ -504,8 +510,6 @@ https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8
 http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon (Sweden) (540p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" tvg-id="Nickelodeon.se@SD" tvg-country="SE" group-title="Sweden",Nickelodeon (Sweden) (540p)
 http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8
-#EXTINF:-1 tvg-name="Nicktoons Scandinavia (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" tvg-id="NicktoonsScandinavia.nl@SD" tvg-country="SE" group-title="Sweden",Nicktoons Scandinavia (576p)
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 #EXTINF:-1 tvg-name="NonStop Kung Fu" tvg-logo="https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png" tvg-id="NonStopKungFu.se@SE" tvg-country="SE" group-title="Sweden",NonStop Kung Fu
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 #EXTINF:-1 tvg-name="NRK1 (720p)" tvg-logo="https://i.imgur.com/9tj8ds7.png" tvg-id="NRK1.no@SD" tvg-country="SE" group-title="Sweden",NRK1 (720p)
@@ -646,6 +650,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-name="V Series (1080p)" tvg-logo="https://i.imgur.com/IXWuXB0.png" tvg-id="VSeries.se@SD" tvg-country="SE" group-title="Sweden",V Series (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Extra (1080p)" tvg-logo="https://i.imgur.com/xwdHxtk.png" tvg-id="VSportExtra.se@SD" tvg-country="SE" group-title="Sweden",V Sport Extra (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+#EXTINF:-1 tvg-name="V Sport Football (720p)" tvg-logo="https://i.imgur.com/8zupSOw.png" tvg-id="VSportFootball.se@SD" tvg-country="SE" group-title="Sweden",V Sport Football (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
 #EXTINF:-1 tvg-name="V Sport Golf (540p)" tvg-logo="https://i.imgur.com/wCw8Pmz.png" tvg-id="VSportGolf.se@SD" tvg-country="SE" group-title="Sweden",V Sport Golf (540p)
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 #EXTINF:-1 tvg-name="V Sport Motor (1080p)" tvg-logo="https://i.imgur.com/zspl8AY.png" tvg-id="VSportMotor.se@SD" tvg-country="SE" group-title="Sweden",V Sport Motor (1080p)
