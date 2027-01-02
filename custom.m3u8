@@ -169,6 +169,8 @@ http://85.117.61.84/cnnturk/index.m3u8
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
 #EXTINF:-1 tvg-name="DHA (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/VZhag2x.png" tvg-id="DHA.tr@SD" tvg-country="TR" group-title="Turkey",DHA (720p) [Not 24/7]
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel (Turkiye)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" tvg-id="DiscoveryChannel.tr@SD" tvg-country="TR" group-title="Turkey",Discovery Channel (Turkiye)
+https://one.st23.lol/hls/discovery/index.m3u8
 #EXTINF:-1 tvg-name="Diyanet TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" tvg-id="DiyanetTV.tr@SD" tvg-country="TR" group-title="Turkey",Diyanet TV (1080p)
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Diyar TV (720p)" tvg-logo="https://i.imgur.com/qWkHjRA.png" tvg-id="DiyarTV.tr@SD" tvg-country="TR" group-title="Turkey",Diyar TV (720p)
